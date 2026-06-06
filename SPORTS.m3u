@@ -1,0 +1,66 @@
+#EXTM3U
+
+#For OILY Only
+
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" ,HUB PREMIER 101
+http://line.vueott.com:80/play/live.php?mac=00:1B:79:F0:F6:A2&stream=1032529&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" ,HUB PREMIER 102
+http://line.iptveros.com:80/play/live.php?mac=00:1A:79:60:86:D9&stream=1032529&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" ,HUB PREMIER 103
+http://magtx.coretvco.vip:80/play/live.php?mac=00:1B:79:20:1C:9E&stream=1032529&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER1.png" ,HUB PREMIER 104
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032529&extension=ts
+
+
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" ,HUB PREMIER 201
+http://line.vueott.com:80/play/live.php?mac=00:1B:79:F0:F6:A2&stream=1032518&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" ,HUB PREMIER 202
+http://line.iptveros.com:80/play/live.php?mac=00:1A:79:60:86:D9&stream=1032528&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" ,HUB PREMIER 203
+http://magtx.coretvco.vip:80/play/live.php?mac=00:1B:79:20:1C:9E&stream=1032528&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER2.png" ,HUB PREMIER 204
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032528&extension=ts
+
+
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" ,HUB PREMIER 301
+http://line.vueott.com:80/play/live.php?mac=00:1B:79:F0:F6:A2&stream=1032527&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" ,HUB PREMIER 302
+http://line.iptveros.com:80/play/live.php?mac=00:1A:79:60:86:D9&stream=1032527&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" ,HUB PREMIER 303
+http://magtx.coretvco.vip:80/play/live.php?mac=00:1B:79:20:1C:9E&stream=1032527&extension=ts
+#EXTINF:-1 group-title="HUB PREMIER" tvg-logo="http://51.158.145.100/picons/logos/UKNEW/HUBPREMIER3.png" ,HUB PREMIER 304
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032527&extension=ts
+
+
+#EXTINF:-1 group-title="MONOMAX" tvg-logo="http://51.158.145.100/picons/logos/logos/EVENT.png" ,MonoMax 101
+http://line.iptveros.com:80/play/live.php?mac=00:1A:79:B8:2B:98&stream=1902358&extension=ts
+#EXTINF:-1 group-title="MONOMAX" tvg-logo="http://51.158.145.100/picons/logos/logos/EVENT.png" ,MonoMax 102
+http://magtx.coretvco.vip:80/play/live.php?mac=00:1B:79:20:1C:9E&stream=1902358&extension=ts
+#EXTINF:-1 group-title="MONOMAX" tvg-logo="http://51.158.145.100/picons/logos/logos/EVENT.png" ,MonoMax 103
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1032519&extension=ts
+
+#EXTINF:-1 group-title="📺4K📺" tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" ,TNT ULTIMATE4K+ 101
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:63:4F:FE&stream=1595637&extension=ts
+#EXTINF:-1 group-title="📺4K📺" tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" ,TNT ULTIMATE4K+ 102
+http://weaseltv.live:80/play/live.php?mac=00:1A:79:B1:96:A2&stream=1595637&extension=ts
+
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a1p.png" ,Arena Sport 101
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:36:21:64&stream=559143&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a1p.png" ,Arena Sport 102
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:18:D8:45&stream=559143&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a1p.png" ,Arena Sport 103
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:4C:C3:CD&stream=559143&extension=ts
+
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a2p.png" ,Arena Sport 201
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:36:21:64&stream=559144&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a2p.png" ,Arena Sport 202
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:18:D8:45&stream=559144&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a2p.png" ,Arena Sport 203
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:4C:C3:CD&stream=559144&extension=ts
+
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a3p.png" ,Arena Sport 301
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:36:21:64&stream=559145&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a3p.png" ,Arena Sport 302
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:18:D8:45&stream=559145&extension=ts
+#EXTINF:-1  group-title="📺World Cup 2026📺" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-a3p.png" ,Arena Sport 303
+http://line.smootvone.vip:80/play/live.php?mac=00:1B:79:4C:C3:CD&stream=559145&extension=ts
